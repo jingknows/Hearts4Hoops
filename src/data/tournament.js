@@ -19,6 +19,10 @@ export const tournament = {
 
   registrationForm:
     'https://docs.google.com/forms/d/e/1FAIpQLSdkLqrr7WGmFv3e8I96VKueWvvFYb6yg5X9ded998f9WOhcPA/viewform',
+
+  // Google tag for analytics: a Google Tag Manager ID ("GTM-...") or a GA4
+  // Measurement ID ("G-..."). Leave it empty to turn analytics off.
+  googleAnalyticsId: 'G-56P2L1Z57N',
 };
 
 export const format = [
